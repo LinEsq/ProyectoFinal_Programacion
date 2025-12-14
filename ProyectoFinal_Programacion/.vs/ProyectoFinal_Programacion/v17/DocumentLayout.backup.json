@@ -1,0 +1,632 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|c:\\users\\linsy\\source\\repos\\proyecto_final\\proyectofinal_programacion\\proyectofinal_programacion\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|solutionrelative:proyectofinal_programacion\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\proyectofinal_programacion\\capapresentacion\\cp_tecnicos.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|solutionrelative:proyectofinal_programacion\\capapresentacion\\cp_tecnicos.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\proyectofinal_programacion\\capapresentacion\\cp_tecnicos.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|solutionrelative:proyectofinal_programacion\\capapresentacion\\cp_tecnicos.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\proyectofinal_programacion\\capapresentacion\\cp_tecnicos.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|solutionrelative:proyectofinal_programacion\\capapresentacion\\cp_tecnicos.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\proyectofinal_programacion\\capapresentacion\\cp_reparaciones.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|solutionrelative:proyectofinal_programacion\\capapresentacion\\cp_reparaciones.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\proyectofinal_programacion\\capapresentacion\\cp_reparaciones.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|solutionrelative:proyectofinal_programacion\\capapresentacion\\cp_reparaciones.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\proyectofinal_programacion\\capapresentacion\\cp_reparaciones.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|solutionrelative:proyectofinal_programacion\\capapresentacion\\cp_reparaciones.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\proyectofinal_programacion\\capapresentacion\\cp_equipos.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|solutionrelative:proyectofinal_programacion\\capapresentacion\\cp_equipos.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\proyectofinal_programacion\\capapresentacion\\cp_equipos.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|solutionrelative:proyectofinal_programacion\\capapresentacion\\cp_equipos.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\proyectofinal_programacion\\capapresentacion\\cp_detallesreparacion.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|solutionrelative:proyectofinal_programacion\\capapresentacion\\cp_detallesreparacion.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\proyectofinal_programacion\\capapresentacion\\cp_detallesreparacion.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|solutionrelative:proyectofinal_programacion\\capapresentacion\\cp_detallesreparacion.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\proyectofinal_programacion\\capapresentacion\\cp_asignaciones.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|solutionrelative:proyectofinal_programacion\\capapresentacion\\cp_asignaciones.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\proyectofinal_programacion\\capapresentacion\\cp_asignaciones.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|solutionrelative:proyectofinal_programacion\\capapresentacion\\cp_asignaciones.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\proyectofinal_programacion\\capalogica\\cl_usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|solutionrelative:proyectofinal_programacion\\capalogica\\cl_usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\proyectofinal_programacion\\capalogica\\cl_tecnicos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|solutionrelative:proyectofinal_programacion\\capalogica\\cl_tecnicos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\proyectofinal_programacion\\capalogica\\cl_reparaciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|solutionrelative:proyectofinal_programacion\\capalogica\\cl_reparaciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\proyectofinal_programacion\\capalogica\\cl_equipos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|solutionrelative:proyectofinal_programacion\\capalogica\\cl_equipos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\proyectofinal_programacion\\capalogica\\cl_detallesreparacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|solutionrelative:proyectofinal_programacion\\capalogica\\cl_detallesreparacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\proyectofinal_programacion\\capalogica\\cl_asignaciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|solutionrelative:proyectofinal_programacion\\capalogica\\cl_asignaciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\proyectofinal_programacion\\capadato\\cd_usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|solutionrelative:proyectofinal_programacion\\capadato\\cd_usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\proyectofinal_programacion\\capadato\\cd_tecnicos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|solutionrelative:proyectofinal_programacion\\capadato\\cd_tecnicos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\proyectofinal_programacion\\capadato\\cd_reparaciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|solutionrelative:proyectofinal_programacion\\capadato\\cd_reparaciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\proyectofinal_programacion\\capadato\\cd_equipos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|solutionrelative:proyectofinal_programacion\\capadato\\cd_equipos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\proyectofinal_programacion\\capadato\\cd_detallesreparacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|solutionrelative:proyectofinal_programacion\\capadato\\cd_detallesreparacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\proyectofinal_programacion\\capadato\\cd_asignaciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|solutionrelative:proyectofinal_programacion\\capadato\\cd_asignaciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\proyectofinal_programacion\\capapresentacion\\cp_usuario.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|solutionrelative:proyectofinal_programacion\\capapresentacion\\cp_usuario.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\proyectofinal_programacion\\principal.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|solutionrelative:proyectofinal_programacion\\principal.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\proyectofinal_programacion\\principal.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|solutionrelative:proyectofinal_programacion\\principal.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\proyectofinal_programacion\\logintemplate\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|solutionrelative:proyectofinal_programacion\\logintemplate\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\proyectofinal_programacion\\capapresentacion\\cp_usuario.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|solutionrelative:proyectofinal_programacion\\capapresentacion\\cp_usuario.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\proyectofinal_programacion\\menuweb\\menu.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|solutionrelative:proyectofinal_programacion\\menuweb\\menu.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\proyectofinal_programacion\\menuweb\\menu.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|solutionrelative:proyectofinal_programacion\\menuweb\\menu.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\proyectofinal_programacion\\inicio.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|solutionrelative:proyectofinal_programacion\\inicio.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\proyectofinal_programacion\\logintemplate\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|solutionrelative:proyectofinal_programacion\\logintemplate\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\proyectofinal_programacion\\logintemplate\\css\\main.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|solutionrelative:proyectofinal_programacion\\logintemplate\\css\\main.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\proyectofinal_programacion\\inicio.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|solutionrelative:proyectofinal_programacion\\inicio.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\proyectofinal_programacion\\logintemplate\\index.html.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|solutionrelative:proyectofinal_programacion\\logintemplate\\index.html.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\proyectofinal_programacion\\logintemplate\\images\\pngtree-beach-along-isla-catalina-dominican-republic-image_15936028.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{FFF3289B-866B-44A4-B6C0-C657AC130B00}|ProyectoFinal_Programacion\\ProyectoFinal_Programacion.csproj|solutionrelative:proyectofinal_programacion\\logintemplate\\images\\pngtree-beach-along-isla-catalina-dominican-republic-image_15936028.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CP_Reparaciones.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\CapaPresentacion\\CP_Reparaciones.aspx.cs",
+              "RelativeDocumentMoniker": "ProyectoFinal_Programacion\\CapaPresentacion\\CP_Reparaciones.aspx.cs",
+              "ToolTip": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\CapaPresentacion\\CP_Reparaciones.aspx.cs",
+              "RelativeToolTip": "ProyectoFinal_Programacion\\CapaPresentacion\\CP_Reparaciones.aspx.cs",
+              "ViewState": "AgIAAJQAAAAAAAAAAADwv5EAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T02:18:54.687Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CP_Reparaciones.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\CapaPresentacion\\CP_Reparaciones.aspx.designer.cs",
+              "RelativeDocumentMoniker": "ProyectoFinal_Programacion\\CapaPresentacion\\CP_Reparaciones.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\CapaPresentacion\\CP_Reparaciones.aspx.designer.cs",
+              "RelativeToolTip": "ProyectoFinal_Programacion\\CapaPresentacion\\CP_Reparaciones.aspx.designer.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAuwGEAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T01:06:45.72Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CP_Tecnicos.aspx",
+              "DocumentMoniker": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\CapaPresentacion\\CP_Tecnicos.aspx",
+              "RelativeDocumentMoniker": "ProyectoFinal_Programacion\\CapaPresentacion\\CP_Tecnicos.aspx",
+              "ToolTip": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\CapaPresentacion\\CP_Tecnicos.aspx",
+              "RelativeToolTip": "ProyectoFinal_Programacion\\CapaPresentacion\\CP_Tecnicos.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-11T23:50:51.76Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CP_Tecnicos.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\CapaPresentacion\\CP_Tecnicos.aspx.cs",
+              "RelativeDocumentMoniker": "ProyectoFinal_Programacion\\CapaPresentacion\\CP_Tecnicos.aspx.cs",
+              "ToolTip": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\CapaPresentacion\\CP_Tecnicos.aspx.cs",
+              "RelativeToolTip": "ProyectoFinal_Programacion\\CapaPresentacion\\CP_Tecnicos.aspx.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAowFYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T23:51:11.539Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CP_Tecnicos.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\CapaPresentacion\\CP_Tecnicos.aspx.designer.cs",
+              "RelativeDocumentMoniker": "ProyectoFinal_Programacion\\CapaPresentacion\\CP_Tecnicos.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\CapaPresentacion\\CP_Tecnicos.aspx.designer.cs",
+              "RelativeToolTip": "ProyectoFinal_Programacion\\CapaPresentacion\\CP_Tecnicos.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T00:11:00.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\Web.config",
+              "RelativeDocumentMoniker": "ProyectoFinal_Programacion\\Web.config",
+              "ToolTip": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\Web.config",
+              "RelativeToolTip": "ProyectoFinal_Programacion\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-12-04T20:39:16.084Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CP_Reparaciones.aspx",
+              "DocumentMoniker": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\CapaPresentacion\\CP_Reparaciones.aspx",
+              "RelativeDocumentMoniker": "ProyectoFinal_Programacion\\CapaPresentacion\\CP_Reparaciones.aspx",
+              "ToolTip": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\CapaPresentacion\\CP_Reparaciones.aspx",
+              "RelativeToolTip": "ProyectoFinal_Programacion\\CapaPresentacion\\CP_Reparaciones.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-11T02:18:30.726Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CP_Equipos.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\CapaPresentacion\\CP_Equipos.aspx.cs",
+              "RelativeDocumentMoniker": "ProyectoFinal_Programacion\\CapaPresentacion\\CP_Equipos.aspx.cs",
+              "ToolTip": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\CapaPresentacion\\CP_Equipos.aspx.cs",
+              "RelativeToolTip": "ProyectoFinal_Programacion\\CapaPresentacion\\CP_Equipos.aspx.cs",
+              "ViewState": "AgIAAHYAAAAAAAAAAADwv4AAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T00:57:02.439Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CP_Equipos.aspx",
+              "DocumentMoniker": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\CapaPresentacion\\CP_Equipos.aspx",
+              "RelativeDocumentMoniker": "ProyectoFinal_Programacion\\CapaPresentacion\\CP_Equipos.aspx",
+              "ToolTip": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\CapaPresentacion\\CP_Equipos.aspx",
+              "RelativeToolTip": "ProyectoFinal_Programacion\\CapaPresentacion\\CP_Equipos.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-11T00:56:17.53Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CP_DetallesReparacion.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\CapaPresentacion\\CP_DetallesReparacion.aspx.cs",
+              "RelativeDocumentMoniker": "ProyectoFinal_Programacion\\CapaPresentacion\\CP_DetallesReparacion.aspx.cs",
+              "ToolTip": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\CapaPresentacion\\CP_DetallesReparacion.aspx.cs",
+              "RelativeToolTip": "ProyectoFinal_Programacion\\CapaPresentacion\\CP_DetallesReparacion.aspx.cs",
+              "ViewState": "AgIAAI0AAAAAAAAAAAAIwIYAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T01:53:27.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CP_DetallesReparacion.aspx",
+              "DocumentMoniker": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\CapaPresentacion\\CP_DetallesReparacion.aspx",
+              "RelativeDocumentMoniker": "ProyectoFinal_Programacion\\CapaPresentacion\\CP_DetallesReparacion.aspx",
+              "ToolTip": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\CapaPresentacion\\CP_DetallesReparacion.aspx",
+              "RelativeToolTip": "ProyectoFinal_Programacion\\CapaPresentacion\\CP_DetallesReparacion.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-11T01:53:06.139Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CP_Asignaciones.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\CapaPresentacion\\CP_Asignaciones.aspx.cs",
+              "RelativeDocumentMoniker": "ProyectoFinal_Programacion\\CapaPresentacion\\CP_Asignaciones.aspx.cs",
+              "ToolTip": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\CapaPresentacion\\CP_Asignaciones.aspx.cs",
+              "RelativeToolTip": "ProyectoFinal_Programacion\\CapaPresentacion\\CP_Asignaciones.aspx.cs",
+              "ViewState": "AgIAAHkAAAAAAAAAAADwv3IAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T23:44:29.735Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CP_Asignaciones.aspx",
+              "DocumentMoniker": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\CapaPresentacion\\CP_Asignaciones.aspx",
+              "RelativeDocumentMoniker": "ProyectoFinal_Programacion\\CapaPresentacion\\CP_Asignaciones.aspx",
+              "ToolTip": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\CapaPresentacion\\CP_Asignaciones.aspx",
+              "RelativeToolTip": "ProyectoFinal_Programacion\\CapaPresentacion\\CP_Asignaciones.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-11T23:44:04.409Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CL_Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\CapaLogica\\CL_Usuario.cs",
+              "RelativeDocumentMoniker": "ProyectoFinal_Programacion\\CapaLogica\\CL_Usuario.cs",
+              "ToolTip": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\CapaLogica\\CL_Usuario.cs",
+              "RelativeToolTip": "ProyectoFinal_Programacion\\CapaLogica\\CL_Usuario.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAswDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T04:14:44.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CL_Tecnicos.cs",
+              "DocumentMoniker": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\CapaLogica\\CL_Tecnicos.cs",
+              "RelativeDocumentMoniker": "ProyectoFinal_Programacion\\CapaLogica\\CL_Tecnicos.cs",
+              "ToolTip": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\CapaLogica\\CL_Tecnicos.cs",
+              "RelativeToolTip": "ProyectoFinal_Programacion\\CapaLogica\\CL_Tecnicos.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA1wBsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T23:50:13.299Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CL_Reparaciones.cs",
+              "DocumentMoniker": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\CapaLogica\\CL_Reparaciones.cs",
+              "RelativeDocumentMoniker": "ProyectoFinal_Programacion\\CapaLogica\\CL_Reparaciones.cs",
+              "ToolTip": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\CapaLogica\\CL_Reparaciones.cs",
+              "RelativeToolTip": "ProyectoFinal_Programacion\\CapaLogica\\CL_Reparaciones.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAgwDQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T02:07:23.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CL_Equipos.cs",
+              "DocumentMoniker": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\CapaLogica\\CL_Equipos.cs",
+              "RelativeDocumentMoniker": "ProyectoFinal_Programacion\\CapaLogica\\CL_Equipos.cs",
+              "ToolTip": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\CapaLogica\\CL_Equipos.cs",
+              "RelativeToolTip": "ProyectoFinal_Programacion\\CapaLogica\\CL_Equipos.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAA3wCsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T00:44:32.864Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CL_DetallesReparacion.cs",
+              "DocumentMoniker": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\CapaLogica\\CL_DetallesReparacion.cs",
+              "RelativeDocumentMoniker": "ProyectoFinal_Programacion\\CapaLogica\\CL_DetallesReparacion.cs",
+              "ToolTip": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\CapaLogica\\CL_DetallesReparacion.cs",
+              "RelativeToolTip": "ProyectoFinal_Programacion\\CapaLogica\\CL_DetallesReparacion.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAgwBEAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T01:52:14.893Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CL_Asignaciones.cs",
+              "DocumentMoniker": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\CapaLogica\\CL_Asignaciones.cs",
+              "RelativeDocumentMoniker": "ProyectoFinal_Programacion\\CapaLogica\\CL_Asignaciones.cs",
+              "ToolTip": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\CapaLogica\\CL_Asignaciones.cs",
+              "RelativeToolTip": "ProyectoFinal_Programacion\\CapaLogica\\CL_Asignaciones.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T23:43:25.945Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CapaDato\\CD_Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\CapaDato\\CD_Usuario.cs",
+              "RelativeDocumentMoniker": "ProyectoFinal_Programacion\\CapaDato\\CD_Usuario.cs",
+              "ToolTip": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\CapaDato\\CD_Usuario.cs",
+              "RelativeToolTip": "ProyectoFinal_Programacion\\CapaDato\\CD_Usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T17:12:05.786Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CD_Tecnicos.cs",
+              "DocumentMoniker": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\CapaDato\\CD_Tecnicos.cs",
+              "RelativeDocumentMoniker": "ProyectoFinal_Programacion\\CapaDato\\CD_Tecnicos.cs",
+              "ToolTip": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\CapaDato\\CD_Tecnicos.cs",
+              "RelativeToolTip": "ProyectoFinal_Programacion\\CapaDato\\CD_Tecnicos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T04:00:42.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CD_Reparaciones.cs",
+              "DocumentMoniker": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\CapaDato\\CD_Reparaciones.cs",
+              "RelativeDocumentMoniker": "ProyectoFinal_Programacion\\CapaDato\\CD_Reparaciones.cs",
+              "ToolTip": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\CapaDato\\CD_Reparaciones.cs",
+              "RelativeToolTip": "ProyectoFinal_Programacion\\CapaDato\\CD_Reparaciones.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T02:09:16.491Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CapaDato\\CD_Equipos.cs",
+              "DocumentMoniker": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\CapaDato\\CD_Equipos.cs",
+              "RelativeDocumentMoniker": "ProyectoFinal_Programacion\\CapaDato\\CD_Equipos.cs",
+              "ToolTip": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\CapaDato\\CD_Equipos.cs",
+              "RelativeToolTip": "ProyectoFinal_Programacion\\CapaDato\\CD_Equipos.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAiwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T17:23:29.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CD_DetallesReparacion.cs",
+              "DocumentMoniker": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\CapaDato\\CD_DetallesReparacion.cs",
+              "RelativeDocumentMoniker": "ProyectoFinal_Programacion\\CapaDato\\CD_DetallesReparacion.cs",
+              "ToolTip": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\CapaDato\\CD_DetallesReparacion.cs",
+              "RelativeToolTip": "ProyectoFinal_Programacion\\CapaDato\\CD_DetallesReparacion.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAowCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T03:56:40.878Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "CD_Asignaciones.cs",
+              "DocumentMoniker": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\CapaDato\\CD_Asignaciones.cs",
+              "RelativeDocumentMoniker": "ProyectoFinal_Programacion\\CapaDato\\CD_Asignaciones.cs",
+              "ToolTip": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\CapaDato\\CD_Asignaciones.cs",
+              "RelativeToolTip": "ProyectoFinal_Programacion\\CapaDato\\CD_Asignaciones.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAgwE0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T03:58:30.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CP_Usuario.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\CapaPresentacion\\CP_Usuario.aspx.cs",
+              "RelativeDocumentMoniker": "ProyectoFinal_Programacion\\CapaPresentacion\\CP_Usuario.aspx.cs",
+              "ToolTip": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\CapaPresentacion\\CP_Usuario.aspx.cs",
+              "RelativeToolTip": "ProyectoFinal_Programacion\\CapaPresentacion\\CP_Usuario.aspx.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAswGwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T23:26:45.245Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Principal.aspx",
+              "DocumentMoniker": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\Principal.aspx",
+              "RelativeDocumentMoniker": "ProyectoFinal_Programacion\\Principal.aspx",
+              "ToolTip": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\Principal.aspx",
+              "RelativeToolTip": "ProyectoFinal_Programacion\\Principal.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-01T15:34:32.596Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Principal.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\Principal.aspx.cs",
+              "RelativeDocumentMoniker": "ProyectoFinal_Programacion\\Principal.aspx.cs",
+              "ToolTip": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\Principal.aspx.cs",
+              "RelativeToolTip": "ProyectoFinal_Programacion\\Principal.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T21:59:46.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Login.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\LoginTemplate\\Login.aspx.cs",
+              "RelativeDocumentMoniker": "ProyectoFinal_Programacion\\LoginTemplate\\Login.aspx.cs",
+              "ToolTip": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\LoginTemplate\\Login.aspx.cs",
+              "RelativeToolTip": "ProyectoFinal_Programacion\\LoginTemplate\\Login.aspx.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAuwCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T22:57:41.138Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "CP_Usuario.aspx",
+              "DocumentMoniker": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\CapaPresentacion\\CP_Usuario.aspx",
+              "RelativeDocumentMoniker": "ProyectoFinal_Programacion\\CapaPresentacion\\CP_Usuario.aspx",
+              "ToolTip": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\CapaPresentacion\\CP_Usuario.aspx",
+              "RelativeToolTip": "ProyectoFinal_Programacion\\CapaPresentacion\\CP_Usuario.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-04T22:23:18.038Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Menu.aspx",
+              "DocumentMoniker": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\MenuWeb\\Menu.aspx",
+              "RelativeDocumentMoniker": "ProyectoFinal_Programacion\\MenuWeb\\Menu.aspx",
+              "ToolTip": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\MenuWeb\\Menu.aspx",
+              "RelativeToolTip": "ProyectoFinal_Programacion\\MenuWeb\\Menu.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-10T22:35:39.929Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Menu.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\MenuWeb\\Menu.aspx.cs",
+              "RelativeDocumentMoniker": "ProyectoFinal_Programacion\\MenuWeb\\Menu.aspx.cs",
+              "ToolTip": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\MenuWeb\\Menu.aspx.cs",
+              "RelativeToolTip": "ProyectoFinal_Programacion\\MenuWeb\\Menu.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T23:04:16.643Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Inicio.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\Inicio.aspx.cs",
+              "RelativeDocumentMoniker": "ProyectoFinal_Programacion\\Inicio.aspx.cs",
+              "ToolTip": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\Inicio.aspx.cs",
+              "RelativeToolTip": "ProyectoFinal_Programacion\\Inicio.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T16:59:19.774Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "main.css",
+              "DocumentMoniker": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\LoginTemplate\\css\\main.css",
+              "RelativeDocumentMoniker": "ProyectoFinal_Programacion\\LoginTemplate\\css\\main.css",
+              "ToolTip": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\LoginTemplate\\css\\main.css",
+              "RelativeToolTip": "ProyectoFinal_Programacion\\LoginTemplate\\css\\main.css",
+              "ViewState": "AgIAAL4CAAAAAAAAAAAYwMYCAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-05T00:07:42.223Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Inicio.aspx",
+              "DocumentMoniker": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\Inicio.aspx",
+              "RelativeDocumentMoniker": "ProyectoFinal_Programacion\\Inicio.aspx",
+              "ToolTip": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\Inicio.aspx",
+              "RelativeToolTip": "ProyectoFinal_Programacion\\Inicio.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-03T04:22:38.992Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Login.aspx",
+              "DocumentMoniker": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\LoginTemplate\\Login.aspx",
+              "RelativeDocumentMoniker": "ProyectoFinal_Programacion\\LoginTemplate\\Login.aspx",
+              "ToolTip": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\LoginTemplate\\Login.aspx",
+              "RelativeToolTip": "ProyectoFinal_Programacion\\LoginTemplate\\Login.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-04T22:42:55.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "index.html.html",
+              "DocumentMoniker": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\LoginTemplate\\index.html.html",
+              "RelativeDocumentMoniker": "ProyectoFinal_Programacion\\LoginTemplate\\index.html.html",
+              "ToolTip": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\LoginTemplate\\index.html.html",
+              "RelativeToolTip": "ProyectoFinal_Programacion\\LoginTemplate\\index.html.html",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAYwGAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-12-04T22:41:22.885Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "pngtree-beach-along-isla-catalina-dominican-republic-image_15936028.jpg - Bitmap [720x404, 24 bit, JPG]",
+              "DocumentMoniker": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\LoginTemplate\\images\\pngtree-beach-along-isla-catalina-dominican-republic-image_15936028.jpg",
+              "RelativeDocumentMoniker": "ProyectoFinal_Programacion\\LoginTemplate\\images\\pngtree-beach-along-isla-catalina-dominican-republic-image_15936028.jpg",
+              "ToolTip": "C:\\Users\\linsy\\source\\repos\\Proyecto_Final\\ProyectoFinal_Programacion\\ProyectoFinal_Programacion\\LoginTemplate\\images\\pngtree-beach-along-isla-catalina-dominican-republic-image_15936028.jpg - Bitmap [720x404, 24 bit, JPG]",
+              "RelativeToolTip": "ProyectoFinal_Programacion\\LoginTemplate\\images\\pngtree-beach-along-isla-catalina-dominican-republic-image_15936028.jpg - Bitmap [720x404, 24 bit, JPG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-12-04T23:50:05.407Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
